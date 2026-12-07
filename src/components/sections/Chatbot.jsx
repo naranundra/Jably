@@ -47,10 +47,10 @@ export default function Chatbot() {
   const chips = [...(last === 'other' ? ['m0', 'm1', 'm2', 'm3', 'm4'] : ['other']), 'sch', 'prep']
 
   return (
-    <div className="fixed right-4 bottom-4 z-50 flex flex-col items-end gap-3">
+    <div className="fixed right-4 bottom-24 z-50 flex flex-col items-end gap-3">
       {open && (
         <div role="dialog" aria-label={t('chat.title')} onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}
-          className="flex h-[min(560px,calc(100dvh-100px))] w-[min(380px,calc(100vw-32px))] flex-col overflow-hidden rounded-2xl bg-card shadow-2xl">
+          className="flex h-[min(560px,calc(100dvh-180px))] w-[min(380px,calc(100vw-32px))] flex-col overflow-hidden rounded-2xl bg-card shadow-2xl">
           <div className="flex items-center justify-between gap-2 bg-primary py-3 pr-3 pl-4 text-white">
             <div>
               <div className="text-[15px] font-bold">{t('chat.title')}</div>
